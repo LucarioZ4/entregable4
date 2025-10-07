@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>sobre mi</title>
+</head>
+<body>
+    <header>
+        <h1>Mi página personal</h1>
+        <h2>Conóceme un poco más</h2>
+    </header>
+
+    <h1> Gladston Jose Huffington Freite </h1>
+    <img src="Yo.jpg" alt="Foto de Gladston Jose Huffington Freite" style="width:200px;height:auto;"
+    margin: 0 auto;displayblock;>
+    <hr>
+    <h3>Perfil</h3>
+    <p>Soy estudiante de Ingeniería en Sistemas, actualmente en 3er semestre. Sé programar en C++, Java y utilizo PSeInt para diseñar algoritmos.</p>
+
+    <h3>Hobbies</h3>
+    <ul>
+        <li>jugar videojuegos</li>
+        <li>leer libros</li>
+        <li>programar</li>
+        <li>diseñar software</li>
+    </ul>
+
+    <table>
+        <tr>
+            <th>Idioma</th>
+            <th>Nivel</th>
+            <th>Certificado</th>
+        </tr>
+        <tr>
+            <td>Español</td>
+            <th>Nativo</th>
+            <td>No aplica</td>
+        </tr>
+        <tr>
+            <td>Inglés</td>
+            <td>Básico</td>
+            <td>No aplica</td>
+        </tr>
+        <tr>
+            <td>No aplica</td>
+            <td>No aplica</td>
+            <td>No aplica</td>
+        </tr>
+    </table>
+
+    <div class="contact-form">
+        <h2>Formulario de Contacto</h2>
+        <form id="contactForm">
+            <label>Fecha de solicitud</label>
+            <input type="date" name="fecha" id="fecha">
+
+            <label>Nombre</label>
+            <input type="text" name="nombre" id="nombre" required>
+
+            <label>Correo Electrónico</label>
+            <input type="email" name="email" id="email" required>
+
+            <label>Celular</label>
+            <input type="tel" name="cel" id="telefono">
+
+            <label>Mensaje</label>
+            <textarea id="mensaje" name="mensaje"></textarea>
+
+            <label>Descripción</label>
+            <input type="text" name="descripcion" id="descripcion" required>
+
+            <label>Pais</label>
+            <select id="pais" name="pais" required>
+                <option value="">seleccionar</option>
+                <option value="es">España</option>
+                <option value="mx">México</option>
+                <option value="co">Colombia</option>
+                <option value="ar">Argentina</option>
+            </select>
+
+            <input type="submit" value="Enviar">
+            <div id="formMessage" aria-live="polite" style="margin-top:10px;color:green;font-weight:bold"></div>
+        </form>
+    </div>
+    <footer>
+        <h4>Datos de contactos: </h4>
+        <h4>Correo: ghuffington@unicesar.edu.co</h4>
+        <h4>celular: 3108982134</h4>
+        <h4>Sitio Web: www.unicesar.edu.co</h4>
+    </footer>
+</body>
+    <script src="script.js"></script>
+</html>
+</body>
+</html>
